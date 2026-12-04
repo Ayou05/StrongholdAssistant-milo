@@ -1,0 +1,48 @@
+name: PRTS sync check
+
+# PRTS 自动同步管线（T8）的联网实跑。只做 diff 检查，不改任何数据文件；
+# 有变化时 job 失败并上传报告，人工裁决后再由维护者改 build_data.py、
+# 重新生成数据、升版本。不要把这个 job 并回 ci.yml 的 push / PR 触发：
+# 它的退出码 1（有变化待裁决）与 2（抓取/解析失败）是正常信号，
+# 放在每次提交上会把无关 PR 标红。
+#
+# 怎么在 GitHub Actions 上验证（沙箱内不直接抓 web，联网实跑留待这里）：
+# 1. 打开仓库的 Actions 标签页 -> 左侧选 "PRTS sync check"。
+# 2. 点 "Run workflow" 手动跑一次（或等每天定时跑）。
+# 3. 跑完后在本次运行的 Artifacts 里下载 "prts-sync-report"，
+#    打开 sync_report.md / sync_report.json 看结果。
+# 4. 退出码含义：0 = 本地数据与 PRTS 实抓一致，无变化；
+#    1 = 有新增 / 变化 / 本地多出，待人工裁决（报告里逐条列出）；
+#    2 = 抓取失败（PRTS 反爬拦截，STATUS.md §5.1 已记录：脚本直连曾被
+#    403 拦下，只能走 browser.open 文本抓取）或解析出 0 名干员，
+#    报告里 status 为 fetch_failed / parse_failed，数据未改动。
+#    退出码 2 不代表数据错了，只代表这次没拿到 PRTS 页面：
+#    可改用 `python3 sync_prts.py --check --from-file <已保存的页面>`
+#    离线解析已保存的 HTML 再 diff（见 prototype/sync_prts.py 用法）。
+# 5. 若报告显示有变化：不要直接合入；按 STATUS.md §5 / CHANGELOG 的
+#    裁决流程逐条确认，改 build_data.py 再重新生成数据并跑全部测试。
+
+on:
+  schedule:
+    # 每天 02:00 UTC 跑一次（PRTS 更新多在北京时间白天，次日凌晨对账）。
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  prts-sync-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Diff local data against live PRTS operator database
+        working-directory: prototype
+        run: python3 sync_prts.py --check --write-report /tmp/sync-report
+      - name: Upload sync report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prts-sync-report
+          path: /tmp/sync-report
+          retention-days: 30

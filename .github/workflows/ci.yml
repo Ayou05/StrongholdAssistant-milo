@@ -1,0 +1,58 @@
+name: CI
+# PRTS 同步检查不在这里：见 .github/workflows/prts-sync.yml（定时 + 手动触发）。
+# 原因：同步 job 的退出码 1（有变化待裁决）/ 2（PRTS 反爬拦截致抓取失败）
+# 是正常信号，不是代码坏了；放在每次 push / PR 上会把所有 PR 都标红，
+# 还会让一次 PRTS 数值更新阻塞与之无关的代码合入。定时任务失败时
+# 只贴报告、不阻塞合入，人工裁决后再由维护者改数据、升版本。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  prototype-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run prototype tests (stdlib unittest, no dependencies)
+        working-directory: prototype
+        run: python3 -m unittest discover -s tests -v
+      - name: Demo snapshot still decides Leytania first
+        working-directory: prototype
+        run: python3 run.py examples/snapshot_example.json
+
+  data-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerated data matches committed data
+        working-directory: prototype
+        run: |
+          cp -r data /tmp/data-committed
+          python3 build_data.py
+          diff -r /tmp/data-committed data
+      - name: Data files carry versions and sources
+        working-directory: prototype
+        run: |
+          python3 - <<'PY'
+          import json
+          versions = json.load(open("data/versions.json"))["files"]
+          for name in ("operators.json", "minors.json", "strategies.json",
+                       "covenants.json", "economy.json", "tuning.json"):
+              entry = versions[name]
+              assert entry.get("version"), name
+              assert entry.get("source"), name
+          ops = json.load(open("data/operators.json"))
+          # 只断言 count 字段与实际条数一致，不写死人数：
+          # 干员数随 PRTS 更新变化（v0.4.0 起为 144），写死数字会在
+          # 每次新增干员时误报；人数变化由同步管线裁决，不由 CI 硬编码。
+          assert ops["count"] == len(ops["operators"]), "operator count"
+          print("data checks ok")
+          PY
