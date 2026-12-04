@@ -1,0 +1,132 @@
+{
+  "mode": "speed",
+  "strategy": "加急调派",
+  "frames": [
+    {
+      "round": 5,
+      "snapshot": {
+        "captured_at": "2026-12-04T16:00:00+08:00",
+        "command": null,
+        "enemies": [
+          {
+            "name": "领袖（示例，未识别）",
+            "route": "未知"
+          }
+        ],
+        "funds": 5,
+        "majors": {
+          "乌萨斯": {
+            "layers": 0,
+            "status": "banned"
+          },
+          "伊比利亚": {
+            "layers": 0,
+            "status": "banned"
+          },
+          "卡西米尔": {
+            "layers": 0,
+            "status": "incomplete"
+          },
+          "叙拉古": {
+            "layers": 0,
+            "status": "complete"
+          },
+          "炎": {
+            "layers": 0,
+            "status": "banned"
+          },
+          "维多利亚": {
+            "layers": 0,
+            "status": "incomplete"
+          },
+          "莱塔尼亚": {
+            "layers": 0,
+            "status": "complete"
+          },
+          "萨尔贡": {
+            "layers": 0,
+            "status": "incomplete"
+          },
+          "谢拉格": {
+            "layers": 0,
+            "status": "banned"
+          },
+          "阿戈尔": {
+            "layers": 0,
+            "status": "banned"
+          }
+        },
+        "minors_banned": [
+          "精准",
+          "聚合",
+          "助力",
+          "迅捷",
+          "奇迹"
+        ],
+        "notes": "演示算例（用户 2026-11-29 给定局面改写）：手牌拉普兰德、地灵，二三本四五回合拿到复奏、折光；ban 大盟约阿戈尔、伊比利亚、炎、谢拉格、乌萨斯，小盟约禁精准、聚合、助力、迅捷、奇迹。助力被禁使夏栎/星源/淬羽赫默离池，奇迹被禁使复奏的奇迹部分作废。",
+        "operators": {
+          "bench": [],
+          "on_field": [
+            {
+              "covenants": [
+                "叙拉古"
+              ],
+              "elite": false,
+              "name": "拉普兰德",
+              "tier": 1
+            },
+            {
+              "covenants": [
+                "莱塔尼亚",
+                "独行"
+              ],
+              "elite": false,
+              "name": "地灵",
+              "tier": 1
+            },
+            {
+              "covenants": [
+                "莱塔尼亚",
+                "叙拉古",
+                "奇迹"
+              ],
+              "elite": false,
+              "name": "复奏",
+              "tier": 2
+            },
+            {
+              "covenants": [
+                "莱塔尼亚"
+              ],
+              "elite": false,
+              "name": "折光",
+              "tier": 2
+            }
+          ],
+          "shop": [
+            {
+              "covenants": [
+                "莱塔尼亚",
+                "精准"
+              ],
+              "elite": false,
+              "name": "黑键",
+              "tier": 4
+            }
+          ]
+        },
+        "placements": [],
+        "round": 5,
+        "schema_version": "0.1.0",
+        "shop_level": 3
+      },
+      "player_action": {
+        "kind": "buy",
+        "target": "黑键"
+      }
+    }
+  ],
+  "result": "unknown",
+  "final_round": 5,
+  "note": "示例对局记录（非真实通关）：只一帧演示算例快照，result=unknown，不记胜场；快照未记录指令，策略上下文为 unset。"
+}

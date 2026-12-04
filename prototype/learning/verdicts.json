@@ -1,0 +1,189 @@
+[
+  {
+    "guide_id": "L-G1",
+    "title": "纸上谈兵之精迅谢",
+    "source": {
+      "author": "别让梦想只是梦想",
+      "note": "作者自称纸上谈兵，未实测；转载稿",
+      "platform": "233乐园",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-04",
+      "url": "https://www.233leyuan.com/post-detail/2122389307650048000"
+    },
+    "claim": {
+      "main_covenant": "谢拉格",
+      "core_operators": [
+        "角峰",
+        "雪猎",
+        "空弦",
+        "格雷伊",
+        "青枳",
+        "云迹",
+        "极光",
+        "耶拉",
+        "灵知"
+      ],
+      "command": "复奏",
+      "loop": "3精准（雪猎、空弦、格雷伊）+ 3坚守（角峰等）+ 迅捷叠层（空弦跟青枳身后、华法琳朝灵知），灵巧只求40解锁二级效果；3本待到至少第10轮，靠复奏多刷碰对子，5本后再拿投资人。"
+    },
+    "verdict": "verified_with_corrections",
+    "displayable": true,
+    "corrections": [
+      "“格雷伊”按 PRTS 正式名应为“承曦格雷伊”，已按正式名演算",
+      "指令“复奏”的效果未核实（61 条策略仅 8 条已核实），本演算未计入该指令的效果",
+      "主打 谢拉格 场上只有 2/3 人，未激活；引擎下一步是“买 极光：先凑 谢拉格 3 人激活”，先凑启动件再谈收益",
+      "小盟约 灵巧 40 层主张未验证：引擎只投影大盟约层数，不投影小盟约层数，3 回合内够不到与否算不出来"
+    ],
+    "flags": [
+      "来源自述：作者自称纸上谈兵，未实测；转载稿"
+    ],
+    "evidence": {
+      "engine_top": "谢拉格",
+      "engine_top_score": 58.0,
+      "main_score": 58.0,
+      "main_verdict": "勉强能打",
+      "main_confidence": 0.7,
+      "main_layers_projected_3r": 5,
+      "main_reasons": [
+        "角峰：获得时单次 +1 层",
+        "雪猎：获得时单次 +4 层",
+        "小盟约 坚守 在场条件阈值（在场3名不同干员）：非层数型，未计分",
+        "小盟约 精准 在场条件阈值（在场3名不同干员）：非层数型，未计分",
+        "未激活（场上 2/3 人）：先抓本家 3 人再谈收益"
+      ],
+      "next_action": "买 极光：先凑 谢拉格 3 人激活",
+      "banned_out_core": [],
+      "command": {
+        "known": true,
+        "raw": "复奏",
+        "initiator": "复奏",
+        "command": "二重奏",
+        "kind": null,
+        "initial_hp": 18,
+        "effect": null,
+        "effect_source": null,
+        "effect_verified": false,
+        "unlock": null,
+        "covenant": null,
+        "note": "效果/类型/解锁条件未从 PRTS 读到原文，待补录；初始生命值、发起人、指令名、盟约归属已核实"
+      }
+    }
+  },
+  {
+    "guide_id": "L-G2",
+    "title": "叙拉古高层运营思路",
+    "source": {
+      "author": "未署名（转载森空岛官方一图流攻略 + B站视频页）",
+      "note": "运营思路总结帖；作者称 196 次播放，修改于 11/20",
+      "platform": "TapTap 明日方舟论坛",
+      "published": "2026-11-20前后",
+      "retrieved": "2026-12-04",
+      "url": "https://www.taptap.cn/moment/870577795913220662"
+    },
+    "claim": {
+      "main_covenant": "叙拉古",
+      "core_operators": [
+        "拉普兰德",
+        "复奏",
+        "云迹",
+        "奥斯塔",
+        "伺夜",
+        "忍冬"
+      ],
+      "command": "裁度",
+      "loop": "每回合至少用裁度策略能力刷新一次商店；拉普兰德从头到尾见到就买；复奏+云迹激活奇迹，靠多次刷新叠层；异格拉普兰德尽量合成、尽最大可能精二。"
+    },
+    "verdict": "verified",
+    "displayable": true,
+    "corrections": [],
+    "flags": [],
+    "evidence": {
+      "engine_top": "叙拉古",
+      "engine_top_score": 33.3,
+      "main_score": 33.3,
+      "main_verdict": "勉强能打",
+      "main_confidence": 1.0,
+      "main_layers_projected_3r": 12,
+      "main_reasons": [
+        "拉普兰德：获得时单次 +3 层",
+        "复奏 每回合产 3 层"
+      ],
+      "next_action": "主打 叙拉古：保本家层数场上最高",
+      "banned_out_core": [],
+      "command": {
+        "known": true,
+        "raw": "裁度",
+        "initiator": "裁度",
+        "command": "量体裁衣",
+        "kind": "被动",
+        "initial_hp": 26,
+        "effect": "每回合首次主动刷新后获得 1 资金；<在场6名不同干员>干员每次攻击时有一定概率为敌人随机附加一个异常状态，持续一定时间（受层数影响）；敌人存在 2 种或以上异常状态时，每秒对自身及周围的敌人造成真实伤害。细则：每次干员普通攻击/阻挡攻击成功造成伤害后（0.2 秒内置冷却），有 65% 概率对伤害目标随机施加以下效果之一：X 秒的晕眩/寒冷/恐惧/源向诱导/可抵抗缚地、1 层麻痹（持续时间无限）；持续时间 X=(1.5+0.003×层数)秒；6 人效果生效后，每秒检测每个敌方单位是否持有晕眩、寒冷、恐惧、诱导、麻痹、缚地中的任意两种（持有冻结的单位也视为持有寒冷），若符合，对半径 1.1 内的所有可选敌方单位造成 (1400+12×层数) 点的无来源真实溅射伤害。",
+        "effect_source": "PRTS S.W.E.E.P.策略报告（2026-12-04 核对）",
+        "effect_verified": true,
+        "unlock": "累计获得 50 名干员",
+        "covenant": "叙拉古",
+        "note": "6 人效果见 effect；细则见 PRTS 策略报告原文"
+      }
+    }
+  },
+  {
+    "guide_id": "L-G3",
+    "title": "何以卫？精灵迅混流玩法",
+    "source": {
+      "author": "未署名",
+      "note": "卫戍协议三期初见体验与吐槽；精灵迅混流为作者多把实战心得，莱塔尼亚一段为同期观察",
+      "platform": "VGTip",
+      "published": "2026-11-11前后",
+      "retrieved": "2026-12-04",
+      "url": "https://vgtip.3loumao.org/zh-tw/article/he-yi-wei-wei-shu-xie-yi.html"
+    },
+    "claim": {
+      "main_covenant": "莱塔尼亚",
+      "core_operators": [
+        "空弦",
+        "黑键",
+        "纯烬艾雅法拉",
+        "地灵",
+        "复奏",
+        "折光"
+      ],
+      "command": "贾维",
+      "loop": "小贾开，第一回合出1、5块钱上本；只要空弦存在必须抓到；四本拿黑键，五本拿纯烬艾雅法拉（奶羊）叠层；莱塔尼亚后期叠层很快，容易上300层，13回合200多层可打Boss。"
+    },
+    "verdict": "needs_human_review",
+    "displayable": false,
+    "corrections": [],
+    "flags": [
+      "标题主张“莱塔尼亚后期容易上300层，13回合200多层可打Boss”未验证：引擎 3 回合上限投影只有 24 层，够不到 300 层，长线部分须人工裁决或补长线证据"
+    ],
+    "evidence": {
+      "engine_top": "莱塔尼亚",
+      "engine_top_score": 78.0,
+      "main_score": 78.0,
+      "main_verdict": "值得打",
+      "main_confidence": 1.0,
+      "main_layers_projected_3r": 24,
+      "main_reasons": [
+        "地灵 每回合产 2 层",
+        "复奏 每回合产 3 层",
+        "折光 每回合产 3 层"
+      ],
+      "next_action": "主打 莱塔尼亚：保本家层数场上最高",
+      "banned_out_core": [],
+      "command": {
+        "known": true,
+        "raw": "贾维",
+        "initiator": "贾维",
+        "command": "团伙行动",
+        "kind": "被动",
+        "initial_hp": 24,
+        "effect": "每回合内主动刷新 4 次调度中心后，获得 1 名干员（等阶不高于当前调度中心），每回合至多触发 1 次",
+        "effect_source": "PRTS S.W.E.E.P.策略报告（2026-12-04 核对）",
+        "effect_verified": true,
+        "unlock": "通关时的结算阵容中包含 6 名干员",
+        "covenant": "叙拉古",
+        "note": ""
+      }
+    }
+  }
+]

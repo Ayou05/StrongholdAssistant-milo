@@ -1,0 +1,88 @@
+{
+  "source": "PRTS 帮助 v2（2026-12-04 核对）+ 社区研究仓库模板（未核实）",
+  "confirmed": {
+    "sellback_default": 1,
+    "sellback_source": "PRTS 帮助 v2：可以从场上或整备区出售干员，并获得一定资金（默认1点）。",
+    "refresh_cost": 1,
+    "refresh_source": "PRTS 帮助 v2：满足刷新的资金需求时，消耗相应资金可以执行一次手动刷新（默认每次消耗1资金）。",
+    "upgrade_decay_per_round": 1,
+    "upgrade_decay_floor": 0,
+    "upgrade_decay_source": "PRTS 帮助 v2：调度中心升级所需资金每回合-1（最低降为0），升级后，升至下一级的所需资金立即重置为初始需求数。",
+    "funds_reset_each_round": true,
+    "funds_reset_exception": "坎诺特策略「利滚利」：每回合剩余的资金可以继承",
+    "funds_reset_source": "PRTS 帮助 v2：本回合的剩余资金将清零，未被冻结的干员/装备会随之清空。",
+    "merge_rule": "3名同一初始干员晋升精锐；不获得第3名，销毁已有2名初始，发送1名精锐至手牌区",
+    "promotion_reward": "晋升后商店临时刷新3名高于调度中心等级1阶（最多6阶）的干员，调度资金消耗变为0，购买其中1个后退出临时状态",
+    "promotion_source": "PRTS 帮助 v2：干员的获得与精锐化",
+    "special_sellback": {
+      "奥斯塔": {
+        "base": 2,
+        "elite": 3
+      },
+      "温蒂": {
+        "base": 3,
+        "elite": 6
+      }
+    },
+    "special_buy_price": {
+      "真理": 1,
+      "至简": 1
+    }
+  },
+  "template": {
+    "tag": "TEMPLATE — 旧赛季（盟约下半）数据，未在规程版核实，仅供推演参考",
+    "income_by_round": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "income_note": "R1=4、R2=5、R3=6 之后每回合+1，上限10；R1–R3 为社区仓库推导值，后续增长与上限为假设",
+    "upgrade_base_cost": {
+      "1->2": 5,
+      "2->3": 8,
+      "3->4": 11,
+      "4->5": 12,
+      "5->6": 13
+    },
+    "upgrade_base_note": "旧赛季数据（DATA 标签），规程版初始需求数 PRTS 未给出",
+    "buy_price_by_tier": {
+      "1": 2,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4
+    },
+    "buy_price_note": "旧赛季数据（DATA 标签），规程版买入价 PRTS 未给出",
+    "shop_slots_by_level": {
+      "1": "3+1",
+      "2": "4+1",
+      "3": "4+1",
+      "4": "5+1",
+      "5": "5+1",
+      "6": "5+1"
+    },
+    "board_cap": 8,
+    "bench_cap": 10
+  },
+  "unverified": [
+    "规程版每回合固定收入完整数值表（PRTS 帮助 v2 只写「分配一定资金」，无数字）",
+    "规程版调度中心逐级升本初始需求数（PRTS 帮助 v2 只写每回合-1 与重置规则，无初始数）",
+    "规程版逐阶买入价（PRTS 帮助 v2 未给出）",
+    "高难度下残缺盟约是否变为禁掉（用户也不确定）",
+    "调和能否被禁（PRTS 未明说）",
+    "绝技成员表（PRTS 未列出）"
+  ]
+}
