@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "id": "V1",
+      "title": "N14/N15 前期飞天无人机",
+      "source": "用户 2026-12-04 实战口述（replay_cases.json R4）",
+      "veteran_play": "N14/N15 第 1-2 回合就塞飞天无人机，前期没对空很难受；低难（N10 以下）前期多为地面怪，很少出对空。",
+      "engine": {
+        "early_air_risk": {
+          "basis": "user_observation_unverified",
+          "note": "用户 2026-12-04 实战口述，未经录像统计验证；PRTS 敌人波次表未建模",
+          "level": 14,
+          "round": 1,
+          "air_threat": "high",
+          "detail": "N14 第 1 回合：用户观察到前期塞飞天无人机，前期无对空会很难受",
+          "confidence": 0.5
+        },
+        "anti_air_gap": {
+          "status": "unknown",
+          "detail": "快照未带 can_hit_air 标记，对空能力无法判断；不要凭印象断言缺口",
+          "air_operators": [],
+          "confidence": 0.3,
+          "basis": "user_observation_unverified"
+        },
+        "playable_covenants": 0,
+        "top": "乌萨斯",
+        "top_score": 0.0,
+        "next_action": "止损：本局无可打大盟约"
+      },
+      "verdict": "gap",
+      "verdict_note": "引擎能标出前期对空风险 high（用户观察口径，置信度 0.5，未验证），但单卡开局下 decide() 给不出可打路线（全部 0 分），对空能力也不进盟约分；老玩家的“优先补对空”引擎算不出来，不是引擎证伪了它，是缺口：对空未建模。",
+      "frozen": false
+    },
+    {
+      "id": "V2",
+      "title": "谢拉格 ban 精准 + 投资人",
+      "source": "一页纸速查实测结论（2026-11-29）vs 本引擎，见 replay_cases.json R2 discrepancy",
+      "veteran_play": "ban 精准 + 投资人后，谢拉格命根小盟约被禁，直接判别碰，不打。",
+      "engine": {
+        "sherag_score": 48.8,
+        "sherag_verdict": "勉强能打",
+        "sherag_layers_projected_3r": 1,
+        "sherag_reasons": [
+          "角峰：获得时单次 +1 层",
+          "凛御银灰：战斗中，自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%（精锐+150%）（不直接产层，未计入投影）"
+        ],
+        "top_pick": "哈洛德",
+        "top_pick_gain": 9.2,
+        "next_action": "主打 谢拉格：保本家层数场上最高"
+      },
+      "verdict": "diverge",
+      "verdict_note": "分歧点：旧版“命根小盟约被 ban 直接判死”是它自己的启发式，未进引擎；按 PRTS 禁令规则，雪猎的核心是谢拉格，禁精准不让它离池，凛御银灰的叠层上限提升也不依赖投资人激活，引擎按公式算出 48.8 分勉强能打。是否把命根-ban 写成引擎规则，待 PRTS/实战裁决，本模块不改引擎、不改数据。",
+      "frozen": true,
+      "frozen_note": "R2 命根-ban 分歧冻结，等 PRTS/实战裁决。"
+    },
+    {
+      "id": "V3",
+      "title": "炎速本摸高星核心",
+      "source": "设计稿节奏讨论（replay_cases.json R3）：炎一星拜松、二星矩，核心夕/烛煌在高星",
+      "veteran_play": "炎低星牌多、分布均衡，但核心夕/烛煌在高星，所以要速本摸高星核心。",
+      "engine": {
+        "yan_score": 41.7,
+        "yan_verdict": "勉强能打",
+        "top_pick": "风絮",
+        "top_pick_gain": 13.4,
+        "second_pick": "乌有",
+        "second_pick_gain": 0.0,
+        "earliest_upgrade_round": 2,
+        "upgrade_value": 0.0,
+        "core_tiers": {
+          "夕": 6,
+          "烛煌": 6
+        },
+        "next_action": "买 风絮：先凑 炎 3 人激活"
+      },
+      "verdict": "agree_with_caveat",
+      "verdict_note": "方向一致：引擎也先买风絮凑炎 3 人激活（+13.4 分），且升本最早第 2 回合（模板价）；出入在升本价值：引擎的升本价值模型只算“下一级最好那张 x 一次刷新摸到它的概率”，本局算出 0.0 分，所以推荐是买人不是升本——它不会为“摸夕/烛煌”这个远期目标单独加分。速本的长期价值是否被低估，待录像样本验证。",
+      "frozen": false
+    },
+    {
+      "id": "V4",
+      "title": "五本卡合成 vs 硬升六本",
+      "source": "访谈 U071-U072（用户高难实战经验，要求计算验证）",
+      "veteran_play": "比起硬升六本，卡在五本做干员进阶，拿比本数高一级（最高六级）的免费奖励干员更划算；硬刷高阶核心出率很低，有时刷一整局都拿不到。",
+      "engine": {
+        "synthesis_reward_tier": 6,
+        "synthesis_best_of_three_gain": 0.0,
+        "upgrade_cost": 13,
+        "upgrade_cost_basis": "template",
+        "earliest_upgrade_round": 8,
+        "verdict": "unverified"
+      },
+      "verdict": "needs_human_review",
+      "verdict_note": "确定账双方一致：晋升后临时刷新 3 名高于本级 1 阶干员免费选 1 名（PRTS 帮助 v2 已确认），升六本模板价 13、最早第 8 回合；但长期卡五本是否更优引擎算不出来——PRTS 没给三选一与常规商店的可靠命中率，15% 只是示例算式，不能当真实出率，需实局样本验证，不默认推荐。",
+      "frozen": false
+    },
+    {
+      "id": "V5",
+      "title": "莱塔尼亚后期上 300 层",
+      "source": "VGTip《何以卫？精灵迅混流玩法》（L-G3，learning/verdicts.json）",
+      "veteran_play": "莱塔尼亚后期叠层很快，容易上 300 层，13 回合 200 多层可打 Boss。",
+      "engine": {
+        "engine_top": "莱塔尼亚",
+        "engine_top_score": 78.0,
+        "main_layers_projected_3r": 24,
+        "main_verdict": "值得打",
+        "next_action": "主打 莱塔尼亚：保本家层数场上最高"
+      },
+      "verdict": "needs_human_review",
+      "verdict_note": "开局部分算对（莱塔尼亚 78 分值得打），但 300 层主张在 3 回合上限投影（24 层）内够不到；引擎不做长线投影，长线部分须人工裁决或补长线证据。本模块不动 L-G3 的裁决（needs_human_review），不把它写进可展示结论区。",
+      "frozen": true,
+      "frozen_note": "L-G3 300 层主张冻结，等 PRTS/实战裁决。"
+    }
+  ],
+  "frozen": [
+    "V2",
+    "V5"
+  ],
+  "summary": {
+    "total": 5,
+    "by_verdict": {
+      "gap": 1,
+      "diverge": 1,
+      "agree_with_caveat": 1,
+      "needs_human_review": 2
+    },
+    "note": "agree/agree_with_caveat 可进结论区参考；diverge / gap / needs_human_review 不进结论区，只作对照记录；冻结项（V2、V5）等 PRTS/实战裁决，本模块不改引擎、不改数据。"
+  }
+}

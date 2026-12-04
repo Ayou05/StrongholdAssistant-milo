@@ -1,0 +1,527 @@
+[
+  {
+    "id": "R1",
+    "theme": "终端",
+    "source": "用户 2026-11-29 演示算例（examples/snapshot_example.json）",
+    "provenance": "reconstructed: 用户给定局面改写，非视频帧提取；视频帧提取待办",
+    "snapshot": {
+      "captured_at": "2026-12-04T16:00:00+08:00",
+      "command": null,
+      "enemies": [
+        {
+          "name": "领袖（示例，未识别）",
+          "route": "未知"
+        }
+      ],
+      "funds": 5,
+      "majors": {
+        "乌萨斯": {
+          "layers": 0,
+          "status": "banned"
+        },
+        "伊比利亚": {
+          "layers": 0,
+          "status": "banned"
+        },
+        "卡西米尔": {
+          "layers": 0,
+          "status": "incomplete"
+        },
+        "叙拉古": {
+          "layers": 0,
+          "status": "complete"
+        },
+        "炎": {
+          "layers": 0,
+          "status": "banned"
+        },
+        "维多利亚": {
+          "layers": 0,
+          "status": "incomplete"
+        },
+        "莱塔尼亚": {
+          "layers": 0,
+          "status": "complete"
+        },
+        "萨尔贡": {
+          "layers": 0,
+          "status": "incomplete"
+        },
+        "谢拉格": {
+          "layers": 0,
+          "status": "banned"
+        },
+        "阿戈尔": {
+          "layers": 0,
+          "status": "banned"
+        }
+      },
+      "minors_banned": [
+        "精准",
+        "聚合",
+        "助力",
+        "迅捷",
+        "奇迹"
+      ],
+      "notes": "演示算例（用户 2026-11-29 给定局面改写）：手牌拉普兰德、地灵，二三本四五回合拿到复奏、折光；ban 大盟约阿戈尔、伊比利亚、炎、谢拉格、乌萨斯，小盟约禁精准、聚合、助力、迅捷、奇迹。助力被禁使夏栎/星源/淬羽赫默离池，奇迹被禁使复奏的奇迹部分作废。",
+      "operators": {
+        "bench": [],
+        "on_field": [
+          {
+            "covenants": [
+              "叙拉古"
+            ],
+            "elite": false,
+            "name": "拉普兰德",
+            "tier": 1
+          },
+          {
+            "covenants": [
+              "莱塔尼亚",
+              "独行"
+            ],
+            "elite": false,
+            "name": "地灵",
+            "tier": 1
+          },
+          {
+            "covenants": [
+              "莱塔尼亚",
+              "叙拉古",
+              "奇迹"
+            ],
+            "elite": false,
+            "name": "复奏",
+            "tier": 2
+          },
+          {
+            "covenants": [
+              "莱塔尼亚"
+            ],
+            "elite": false,
+            "name": "折光",
+            "tier": 2
+          }
+        ],
+        "shop": [
+          {
+            "covenants": [
+              "莱塔尼亚",
+              "精准"
+            ],
+            "elite": false,
+            "name": "黑键",
+            "tier": 4
+          }
+        ]
+      },
+      "placements": [],
+      "round": 5,
+      "schema_version": "0.1.0",
+      "shop_level": 3
+    },
+    "expected": {
+      "top_covenant": "莱塔尼亚",
+      "verdict": "值得打",
+      "next_action_contains": "莱塔尼亚"
+    }
+  },
+  {
+    "id": "R2",
+    "theme": "终端",
+    "source": "一页纸速查实测结论：ban 投资人 + 精准后谢拉格进别碰（2026-11-29）",
+    "provenance": "reconstructed: 按该结论重建的局面，非视频帧提取",
+    "snapshot": {
+      "schema_version": "0.1.0",
+      "captured_at": "2026-12-04T00:00:00+08:00",
+      "round": 5,
+      "funds": 5,
+      "shop_level": 3,
+      "majors": {
+        "炎": {
+          "status": "complete",
+          "layers": 0
+        },
+        "萨尔贡": {
+          "status": "complete",
+          "layers": 0
+        },
+        "维多利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "谢拉格": {
+          "status": "complete",
+          "layers": 0
+        },
+        "阿戈尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "叙拉古": {
+          "status": "complete",
+          "layers": 0
+        },
+        "卡西米尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "乌萨斯": {
+          "status": "complete",
+          "layers": 0
+        },
+        "伊比利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "莱塔尼亚": {
+          "status": "complete",
+          "layers": 0
+        }
+      },
+      "minors_banned": [
+        "精准",
+        "投资人"
+      ],
+      "operators": {
+        "on_field": [
+          {
+            "name": "角峰",
+            "tier": 1,
+            "covenants": [
+              "谢拉格",
+              "坚守"
+            ],
+            "elite": false
+          },
+          {
+            "name": "极光",
+            "tier": 3,
+            "covenants": [
+              "谢拉格"
+            ],
+            "elite": false
+          },
+          {
+            "name": "凛御银灰",
+            "tier": 5,
+            "covenants": [
+              "谢拉格",
+              "灵巧",
+              "投资人"
+            ],
+            "elite": false
+          }
+        ],
+        "bench": [],
+        "shop": [
+          {
+            "name": "哈洛德",
+            "tier": 4,
+            "covenants": [
+              "谢拉格"
+            ],
+            "elite": false
+          }
+        ]
+      }
+    },
+    "expected": {
+      "covenant": "谢拉格",
+      "verdict": "勉强能打"
+    },
+    "discrepancy": "一页纸旧版结论（ban 精准+投资人后谢拉格进别碰）与本引擎不一致：旧版的“命根小盟约被 ban 直接判死”是它自己的启发式，未进引擎；按 PRTS 禁令规则，雪猎的核心是谢拉格，禁精准不让它离池，凛御银灰的叠层上限提升也不依赖投资人激活，引擎按公式算出 48.8 分勉强能打；是否把命根-ban 写成引擎规则，待 PRTS/实战裁决，暂不编规则。"
+  },
+  {
+    "id": "R3",
+    "theme": "终端",
+    "source": "设计稿节奏讨论：炎一星拜松、二星矩，低星多分布均衡，核心夕/烛煌在高星，要速本摸高星核心",
+    "provenance": "reconstructed: 按该节奏重建的开局局面，非视频帧提取",
+    "snapshot": {
+      "schema_version": "0.1.0",
+      "captured_at": "2026-12-04T00:00:00+08:00",
+      "round": 2,
+      "funds": 4,
+      "shop_level": 1,
+      "majors": {
+        "炎": {
+          "status": "complete",
+          "layers": 0
+        },
+        "萨尔贡": {
+          "status": "complete",
+          "layers": 0
+        },
+        "维多利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "谢拉格": {
+          "status": "complete",
+          "layers": 0
+        },
+        "阿戈尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "叙拉古": {
+          "status": "complete",
+          "layers": 0
+        },
+        "卡西米尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "乌萨斯": {
+          "status": "complete",
+          "layers": 0
+        },
+        "伊比利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "莱塔尼亚": {
+          "status": "complete",
+          "layers": 0
+        }
+      },
+      "minors_banned": [],
+      "operators": {
+        "on_field": [
+          {
+            "name": "拜松",
+            "tier": 1,
+            "covenants": [
+              "炎",
+              "坚守"
+            ],
+            "elite": false
+          },
+          {
+            "name": "矩",
+            "tier": 2,
+            "covenants": [
+              "炎"
+            ],
+            "elite": false
+          }
+        ],
+        "bench": [],
+        "shop": [
+          {
+            "name": "风絮",
+            "tier": 3,
+            "covenants": [
+              "炎"
+            ],
+            "elite": false
+          },
+          {
+            "name": "乌有",
+            "tier": 3,
+            "covenants": [
+              "炎"
+            ],
+            "elite": false
+          }
+        ]
+      }
+    },
+    "expected": {
+      "top_covenant": "炎",
+      "next_action_contains": "炎"
+    }
+  },
+  {
+    "id": "R4",
+    "theme": "可露希尔",
+    "source": "用户 2026-12-04 实战口述：N14/N15 前期第 1-2 回合塞飞天无人机",
+    "provenance": "reconstructed: 按口述重建的局面；对空缺口按快照标记算，未带标记则判 unknown",
+    "snapshot": {
+      "schema_version": "0.1.0",
+      "captured_at": "2026-12-04T00:00:00+08:00",
+      "round": 1,
+      "funds": 4,
+      "shop_level": 1,
+      "majors": {
+        "炎": {
+          "status": "complete",
+          "layers": 0
+        },
+        "萨尔贡": {
+          "status": "complete",
+          "layers": 0
+        },
+        "维多利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "谢拉格": {
+          "status": "complete",
+          "layers": 0
+        },
+        "阿戈尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "叙拉古": {
+          "status": "complete",
+          "layers": 0
+        },
+        "卡西米尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "乌萨斯": {
+          "status": "complete",
+          "layers": 0
+        },
+        "伊比利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "莱塔尼亚": {
+          "status": "complete",
+          "layers": 0
+        }
+      },
+      "minors_banned": [],
+      "operators": {
+        "on_field": [
+          {
+            "name": "地灵",
+            "tier": 1,
+            "covenants": [
+              "莱塔尼亚",
+              "独行"
+            ],
+            "elite": false
+          }
+        ],
+        "bench": [],
+        "shop": [
+          {
+            "name": "折光",
+            "tier": 2,
+            "covenants": [
+              "莱塔尼亚",
+              "精准"
+            ],
+            "elite": false
+          }
+        ]
+      },
+      "difficulty_level": 14
+    },
+    "expected": {
+      "early_air_risk": "high",
+      "anti_air_gap": "unknown"
+    }
+  },
+  {
+    "id": "R5",
+    "theme": "终端",
+    "source": "访谈 U071-U072：五本卡合成拿奖励卡 vs 硬升六本（待验证假设）",
+    "provenance": "reconstructed: 按该假设重建的局面；结论一律 unverified",
+    "snapshot": {
+      "schema_version": "0.1.0",
+      "captured_at": "2026-12-04T00:00:00+08:00",
+      "round": 8,
+      "funds": 6,
+      "shop_level": 5,
+      "majors": {
+        "炎": {
+          "status": "complete",
+          "layers": 0
+        },
+        "萨尔贡": {
+          "status": "complete",
+          "layers": 0
+        },
+        "维多利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "谢拉格": {
+          "status": "complete",
+          "layers": 0
+        },
+        "阿戈尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "叙拉古": {
+          "status": "complete",
+          "layers": 0
+        },
+        "卡西米尔": {
+          "status": "complete",
+          "layers": 0
+        },
+        "乌萨斯": {
+          "status": "complete",
+          "layers": 0
+        },
+        "伊比利亚": {
+          "status": "complete",
+          "layers": 0
+        },
+        "莱塔尼亚": {
+          "status": "complete",
+          "layers": 0
+        }
+      },
+      "minors_banned": [],
+      "operators": {
+        "on_field": [
+          {
+            "name": "凛御银灰",
+            "tier": 5,
+            "covenants": [
+              "谢拉格",
+              "灵巧",
+              "投资人"
+            ],
+            "elite": false
+          },
+          {
+            "name": "凛御银灰",
+            "tier": 5,
+            "covenants": [
+              "谢拉格",
+              "灵巧",
+              "投资人"
+            ],
+            "elite": false
+          }
+        ],
+        "bench": [],
+        "shop": [
+          {
+            "name": "凛御银灰",
+            "tier": 5,
+            "covenants": [
+              "谢拉格",
+              "灵巧",
+              "投资人"
+            ],
+            "elite": false
+          },
+          {
+            "name": "角峰",
+            "tier": 1,
+            "covenants": [
+              "谢拉格",
+              "坚守"
+            ],
+            "elite": false
+          }
+        ]
+      }
+    },
+    "expected": {
+      "third_copy_promotion": true,
+      "synthesis_verdict": "unverified"
+    }
+  }
+]
